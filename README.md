@@ -1,6 +1,6 @@
 
 
-<h1 align="center">Hi , I'm Xingg</h1>
+<h1 align="center">Heyoo, I'm Xingg</h1>
 <h3 align="center"> Software a Student | Learning About Programming & Technology</h3>
 
 <p align="center">
